@@ -1,5 +1,10 @@
 # Presse-Spiegel — redaktionell kuratierte Wahlberichterstattung.
 # Neueste zuerst. partyId optional (Filter in der UI); Quellenpflicht.
+- date: "2026-12-09"
+  title: >-
+    Senat beschuldigt russische Akteure der Manipulation vor Berlin-Wahl
+  sourceLabel: "Berliner Zeitung"
+  sourceUrl: "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOQTBQYlRtQnJRREdlcC1BSmJiVjNta3JSWmFsd2x5VTY2Ym16ZHVUWW1OZXNzT3hrMVpLTXFWR0RSMERqZ1pDVWh2X3V0NUFVX0M0OVR0eWc0aHdrMWlkX2pHc1RacWFvazd6NWtWa3llNnZuNnJIaDVqV2YxNmYyOGhOeGwtcmU4VWlKOVVPT0U0dmwxaHhhUTBfZzZuV2kybUViQThYYWlHcV9vSTh4YzR6dlhMSkNs?oc=5"
 - date: "2026-11-22"
   title: >-
     Abgeordnetenhauswahl: Experte: Emde-Abstimmung könnte Koalitionsgespräche beenden

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-19T11:43:33.228Z",
+  "generatedAt": "2026-12-20T11:51:19.320Z",
   "parties": [
     {
       "id": "afd",
@@ -4432,6 +4432,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-18",
+      "title": "Infografik: Berlin: Zweitstimmenergebnis bei der Abgeordnetenhauswahl 2023 - n-tv.de",
+      "sourceLabel": "n-tv.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBsZWl6dElJaU03UnNlakVjY255X1Vya3FabDA5NkNQRUZUSFFiZkVzSFdlLTBXUEVKTjNyOG84NW1QZnFaNXU4dUVfbmtpVm1ack5UUVBtLTloN25QZkY2OEgyOHQ3RnpS?oc=5"
+    },
     {
       "date": "2026-12-09",
       "title": "Senat beschuldigt russische Akteure der Manipulation vor Berlin-Wahl",

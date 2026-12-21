@@ -1,5 +1,11 @@
 # Presse-Spiegel — redaktionell kuratierte Wahlberichterstattung.
 # Neueste zuerst. partyId optional (Filter in der UI); Quellenpflicht.
+- date: "2026-12-20"
+  partyId: linke
+  title: >-
+    Umfrage: Linke in Berlin weiter klar vorn – SPD stürzt auf zehn Prozent ab
+  sourceLabel: "WELT"
+  sourceUrl: "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQVVJJUGktb1VTbFVSYlY2czF2czkzZE5ORVdvUGEyRVFZVmJDOUhzd29QSFJFZWMzVTg0b0o1dWhDNktDNm9ydGZKQlVPaFZxT2NZcUl4SDd5MGJVQlBHTEtvTjNKT1c4b2I0MDhQcXdERXdLTUZaclkyMGl0Nl9OVHViUjB4QmlBbzFxeUZYcm5Mb2pyX24wTHJRQU1sWHBocU9iOUhnYUdXdHEtZVRwXy1XdmhpMWtBUTFUalNTczlURmE4MWxKNEFBeWFEaVRHQ0I3anF6dlhXSG5VaUJBVVBOUQ?oc=5"
 - date: "2026-12-18"
   title: >-
     Infografik: Berlin: Zweitstimmenergebnis bei der Abgeordnetenhauswahl 2023 - n-tv.de

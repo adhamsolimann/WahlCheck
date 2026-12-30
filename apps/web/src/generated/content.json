@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T15:58:17.767Z",
+  "generatedAt": "2026-12-30T13:54:28.978Z",
   "parties": [
     {
       "id": "afd",
@@ -4432,6 +4432,18 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-30",
+      "title": "Jahresrückblick: Abgeordnetenhauswahl in Berlin",
+      "sourceLabel": "rbb24 Inforadio",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNb3ZBN09qR0paa1pPczhralVVZmUtSnlrOS0zRm4yX0dkcWxVSm16VVpaX1pWYkdBaWhQdl9LWXVpeDZqUnQwY1J4cW1ORkVKM0pNcDY1bDRQV1NnNGxXYjRhR0dCVmlkME1TZXdXdFpKMmRVQWR0X2k3aG1tUW42cTVCTFE5TE54ZzlfOEdoa2psMVZCMUlHbG5rYWZZRDBrMUtQbThXZzlHVU1DczhTN0ticmNSZEk5Y0VFdkdQMjFpZGdCNHdyNUFkY0tqLXc3N1NaSg?oc=5"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Infografik: Abgeordnetenhauswahl Berlin 2026 - Sitze laut vorläufigem amtl. Endergebnis, 20.09.2026 - n-tv.de",
+      "sourceLabel": "n-tv.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5fd3c1Skw5UFNlcXJHZkVfRy1ac0ItQXA3Sk1ZdllwR3NHOWxIby15dm55eFNDcXR4UmEtVnliNUVlSlBPR1QxTnZsUnFqaFEtZ0pMRWhYcjBFNlNnRVZOT0F4SFVtWlZf?oc=5"
+    },
     {
       "date": "2026-12-20",
       "partyId": "linke",

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T13:54:28.978Z",
+  "generatedAt": "2026-12-31T14:08:26.122Z",
   "parties": [
     {
       "id": "afd",
@@ -4432,6 +4432,12 @@
     }
   ],
   "news": [
+    {
+      "date": "2026-12-30",
+      "title": "Infografik: Berlin - Abgeordnetenhauswahl 2026 - Stimmanteile nach Bildung, 20.09.2026 - n-tv.de",
+      "sourceLabel": "n-tv.de",
+      "sourceUrl": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFVVhDeEpGVGZnYUtBd245ZXA4NFFVVElrWTg3VnB1WTZSS284eklReVpQUks1R0RlTzloc1lmejdRemQ1b0hKT0pGUV80TjZRajhyaUFVM2FjZ1JJczF4X0JvbjBYcllj?oc=5"
+    },
     {
       "date": "2026-12-30",
       "title": "Jahresrückblick: Abgeordnetenhauswahl in Berlin",
